@@ -1,0 +1,122 @@
+/* Configuración global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo del espacio animado usando tu imagen */
+body {
+    background: #000;
+    background-image: url("ton618.gif"); /* ← tu imagen local */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    animation: moverFondo 35s ease-in-out infinite alternate;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    overflow: hidden;
+    color: #fff;
+}
+
+/* Animación suave del fondo */
+@keyframes moverFondo {
+    0% {
+        background-position: 50% 50%;
+        transform: scale(1);
+    }
+    100% {
+        background-position: 55% 60%;
+        transform: scale(1.05); /* zoom suave */
+    }
+}
+
+/* Contenedor principal */
+.contenedor {
+    background: rgba(20, 20, 30, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 18px;
+    width: 350px;
+
+    box-shadow: 
+        0 0 25px rgba(0, 0, 0, 0.8),
+        0 0 40px rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(12px);
+    animation: fadeIn 1s ease-out;
+
+    text-align: center;
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Títulos */
+h1, h2 {
+    color: #e4dfe4;
+    text-shadow: 0 0 15px rgb(228, 221, 228);
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #d7d7ff;
+}
+
+/* Inputs */
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 2px solid #3b3b3b;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 16px;
+    backdrop-filter: blur(4px);
+    transition: 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #756c74;
+    box-shadow: 0 0 12px #504a4f;
+}
+
+/* Botones */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    background: linear-gradient(90deg, #f2f2f3, #020202);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px rgba(34, 33, 33, 0.9);
+    background: linear-gradient(90deg, #1b191a, #e5dfeb);
+}
